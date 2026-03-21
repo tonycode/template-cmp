@@ -1,10 +1,11 @@
 rootProject.name = "template-cmp"
 
+@Suppress("UnstableApiUsage")
 pluginManagement {
     repositories {
         google { // https://maven.google.com/web/index.html
-            @Suppress("UnstableApiUsage")
             mavenContent {
+                includeGroupAndSubgroups("android")
                 includeGroupAndSubgroups("androidx")
                 includeGroupAndSubgroups("com.android")
                 includeGroupAndSubgroups("com.google")
@@ -24,6 +25,7 @@ dependencyResolutionManagement {
 
         google { // https://maven.google.com/web/index.html
             mavenContent {
+                includeGroupAndSubgroups("android")
                 includeGroupAndSubgroups("androidx")
                 includeGroupAndSubgroups("com.android")
                 includeGroupAndSubgroups("com.google")
@@ -33,9 +35,9 @@ dependencyResolutionManagement {
     }
 }
 
-// https://docs.gradle.org/9.4.0/userguide/declaring_dependencies_basics.html#sec:type-safe-project-accessors
+// https://docs.gradle.org/9.4.1/userguide/declaring_dependencies_basics.html#sec:type-safe-project-accessors
 enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
-// https://docs.gradle.org/9.4.0/userguide/configuration_cache_enabling.html#config_cache:stable
+// https://docs.gradle.org/9.4.1/userguide/configuration_cache_enabling.html#config_cache:stable
 enableFeaturePreview("STABLE_CONFIGURATION_CACHE")
 
 include(":app:androidApp")
