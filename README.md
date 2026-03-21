@@ -4,6 +4,7 @@ Minimal template for **Multiplatform App** that:
 - targets 🤖Android and 🍎iOS
 - utilizes [Compose Multiplatform](https://kotlinlang.org/compose-multiplatform/) for shared UI
 
+
 ## Structure
 
 ```shell
@@ -12,6 +13,7 @@ Minimal template for **Multiplatform App** that:
     - iosApp/     # iOS native app (Swift)
     - shared/     # shared UI in Compose Multiplatform, and ViewController binding for iOS
 ```
+
 
 ## Fresh stack
 
@@ -22,6 +24,25 @@ Minimal template for **Multiplatform App** that:
 - ComposeMultiplatform 1.10.3
 - Material3
 - AGP 9.1.0
+
+
+## Running
+
+### 🤖Android
+
+**Android Studio**
+- Pick `app.androidApp` run configuration
+
+### 🍎iOS
+
+- Put your `TEAM_ID` into `app/iosApp/Configuration/Config.xcconfig`
+
+**Xcode**
+- Open `app/iosApp/iosApp.xcodeproj` with Xcode
+
+**Android Studio**
+- Pick `iosApp` run configuration
+
 
 ## License
 
