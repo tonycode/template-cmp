@@ -9,3 +9,15 @@ plugins {
     alias(libs.plugins.androidMultiplatformLibrary) apply false
     alias(libs.plugins.androidApplication) apply false
 }
+
+//region tasks
+// Generates gradle-wrapper via `gradle wrapper`.
+tasks.wrapper {
+    gradleVersion = libs.versions.gradle.get()
+    distributionType = Wrapper.DistributionType.ALL
+}
+
+tasks.register("clean", Delete::class) {
+    delete(rootProject.layout.buildDirectory)
+}
+//endregion

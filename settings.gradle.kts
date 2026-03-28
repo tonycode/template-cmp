@@ -2,6 +2,8 @@ rootProject.name = "template-cmp"
 
 @Suppress("UnstableApiUsage")
 pluginManagement {
+    includeBuild("gradle/plugins")
+
     repositories {
         google { // https://maven.google.com/web/index.html
             mavenContent {
