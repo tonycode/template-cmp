@@ -8,8 +8,8 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
-import dev.tonycode.sample.core.platform.dev.tonycode.sample.core.platform.TargetPlatform
-import dev.tonycode.sample.core.platform.dev.tonycode.sample.core.platform.targetPlatform
+import dev.tonycode.sample.core.platform.TargetPlatform
+import dev.tonycode.sample.core.platform.targetPlatform
 
 @Composable
 @Preview
