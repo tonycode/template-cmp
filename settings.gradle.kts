@@ -44,4 +44,5 @@ enableFeaturePreview("STABLE_CONFIGURATION_CACHE")
 
 include(":app:androidApp")
 include(":app:shared")
-include(":core:platform")
+include(":core:platform:domain")
+include(":core:platform:presentation")

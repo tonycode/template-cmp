@@ -8,20 +8,14 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
-import dev.tonycode.sample.core.platform.TargetPlatform
-import dev.tonycode.sample.core.platform.targetPlatform
+import dev.tonycode.sample.core.platform.presentation.platformName
 
 @Composable
 @Preview
 fun RootContent() {
     MaterialTheme {
         Box(Modifier.fillMaxSize()) {
-            val platform = when (targetPlatform) {
-                TargetPlatform.Android -> "Android"
-                TargetPlatform.Ios -> "iOS"
-            }
-
-            Text("Hello, $platform!", Modifier.align(Alignment.Center))
+            Text("Hello, $platformName!", Modifier.align(Alignment.Center))
         }
     }
 }

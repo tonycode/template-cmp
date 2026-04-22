@@ -33,7 +33,7 @@ kotlin {
     sourceSets {
         commonMain {
             dependencies {
-                implementation(project(":core:platform"))
+                implementation(project(":core:platform:domain"))
 
                 implementation(libs.kotlin.stdlib)
                 implementation(libs.compose.runtime)
