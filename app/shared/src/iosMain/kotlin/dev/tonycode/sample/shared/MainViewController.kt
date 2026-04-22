@@ -1,4 +1,4 @@
-package dev.tonycode.sample.compose
+package dev.tonycode.sample.shared
 
 import androidx.compose.ui.window.ComposeUIViewController
 
