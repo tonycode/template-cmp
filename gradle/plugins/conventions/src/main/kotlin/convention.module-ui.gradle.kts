@@ -33,9 +33,14 @@ kotlin {
     sourceSets {
         commonMain {
             dependencies {
+                // Each UI module has access to DesignSystem
+                if (path != ":core:designsystem") {
+                    implementation(project(":core:designsystem"))
+                }
+                // For Platform-specific branching
                 implementation(project(":core:platform:domain"))
 
-                implementation(libs.kotlin.stdlib)
+                // Compose dependencies
                 implementation(libs.compose.runtime)
                 implementation(libs.compose.foundation)
                 implementation(libs.compose.material3)
