@@ -15,8 +15,8 @@ android-compileSdk = "36"
 android-minSdk = "23" # 23 is min for "org.jetbrains.compose.material3:material3"
 android-targetSdk = "36"
 buildTools = "36.1.0"
-agp = "9.1.0" # https://developer.android.com/studio/releases/gradle-plugin
-java = "11"
+agp = "9.2.0" # https://developer.android.com/studio/releases/gradle-plugin
+java = "17"
 
 
 [libraries]
