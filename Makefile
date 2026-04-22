@@ -29,6 +29,7 @@ a-uninstall:
 .PHONY: a-font-current a-font-small a-font-default a-font-large
 .PHONY: a-dpi-current a-dpi-small a-dpi-default a-dpi-large
 .PHONY: a-dka a-dka-on a-dka-off
+.PHONY: a-nav-buttons a-nav-gestures
 
 FONT_SMALL ?= 0.85
 FONT_DEFAULT ?= 1.0
@@ -84,6 +85,20 @@ a-dka-on:
 # Disable "Don't keep activities" toggle in Developer options
 a-dka-off:
 	$(ADB) shell settings put global always_finish_activities 0
+
+# Switch to 3-button navigation
+a-nav-buttons:
+	$(ADB) shell settings put secure navigation_mode 0
+	$(ADB) shell cmd overlay enable com.android.internal.systemui.navbar.threebutton
+	$(ADB) shell cmd overlay disable com.android.internal.systemui.navbar.gestural
+	@echo "Android → navigation: 3-button"
+
+# Switch to gesture navigation
+a-nav-gestures:
+	$(ADB) shell settings put secure navigation_mode 2
+	$(ADB) shell cmd overlay enable com.android.internal.systemui.navbar.gestural
+	$(ADB) shell cmd overlay disable com.android.internal.systemui.navbar.threebutton
+	@echo "Android → navigation: gestures"
 
 
 ## --- iOS App - Management (Simulator) ---

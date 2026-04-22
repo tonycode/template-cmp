@@ -6,7 +6,6 @@ import androidx.compose.material3.Typography
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
-import androidx.compose.ui.graphics.Color
 
 @Composable
 fun DsTheme(
@@ -15,13 +14,13 @@ fun DsTheme(
 ) {
     val colorScheme = if (darkTheme) {
         darkColorScheme(
-            primary = Color(0xFFBB86FC),
-            background = Color(0xFF121212),
+            primary = DsPalette.LavenderMist,
+            background = DsPalette.CharcoalBlack,
         )
     } else {
         lightColorScheme(
-            primary = Color(0xFF6200EE),
-            background = Color(0xFFFFFFFF),
+            primary = DsPalette.ElectricViolet,
+            background = DsPalette.White,
         )
     }
 

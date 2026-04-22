@@ -11,12 +11,15 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
 import dev.tonycode.sample.core.designsystem.theme.DsTheme
+import dev.tonycode.sample.core.designsystem.theme.NavigationBarColorEffect
 import dev.tonycode.sample.core.platform.presentation.platformName
 
 @Composable
 @Preview
 fun RootContent() {
     DsTheme {
+        NavigationBarColorEffect()
+
         Scaffold { innerPadding ->
             Box(Modifier.padding(innerPadding).fillMaxSize()) {
                 Text(
