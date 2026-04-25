@@ -18,7 +18,7 @@ buildTools = "36.1.0"
 agp = "9.2.0" # https://developer.android.com/studio/releases/gradle-plugin
 java = "17"
 
-androidx-activity = "1.13.0" # androidx-activity = { module = "androidx.activity:activity", version = "1.13.0" }
+androidx-activity = "1.13.0" # https://developer.android.com/jetpack/androidx/releases/activity
 
 
 [libraries]

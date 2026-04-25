@@ -18,9 +18,9 @@ Minimal template for **Multiplatform App** that:
 
 ```shell
 - app/
-    - androidApp/ # Android native app (Kotlin)
-    - iosApp/     # iOS native app (Swift)
-    - shared/     # shared UI in Compose Multiplatform, and ViewController binding for iOS
+    - androidApp/ # native Android app (Kotlin)
+    - iosApp/     # native iOS app (Swift)
+    - shared/     # shared UI in Compose Multiplatform (Kotlin, with ViewController bindings for iOS)
 ```
 
 
@@ -37,20 +37,23 @@ Minimal template for **Multiplatform App** that:
 
 ## Running
 
-### 🤖Android
+### 🤖Android (from Android Studio)
 
 **Android Studio**
 - Pick `app.androidApp` run configuration
+- Run
 
-### 🍎iOS
+### 🍎iOS (from Android Studio or Xcode)
 
 - Put your `TEAM_ID` into `app/iosApp/Configuration/Config.xcconfig`
 
 **Android Studio**
 - Pick `iosApp` run configuration
+- Run
 
 **Xcode**
 - Open `app/iosApp/iosApp.xcodeproj` with Xcode
+- Run
 
 
 ## License
