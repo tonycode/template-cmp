@@ -7,6 +7,7 @@
 [![API](https://img.shields.io/badge/API-23%2B-blue.svg?style=flat)](https://apilevels.com)
 
 [![Platform](http://img.shields.io/badge/platform-iOS-brightgreen.svg?logo=apple&style=flat)](https://developer.apple.com/ios/)
+[![iOS](https://img.shields.io/badge/iOS-15.6%2B-blue.svg?style=flat)](https://developer.apple.com/ios/)
 
 Minimal template for **Multiplatform App** that:
 - targets 🤖Android and 🍎iOS
