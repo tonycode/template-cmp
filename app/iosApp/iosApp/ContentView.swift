@@ -17,6 +17,3 @@ struct ContentView: View {
             .ignoresSafeArea(.all, edges: .all) // Fill the whole screen including status bar and bottom bar
     }
 }
-
-
-
