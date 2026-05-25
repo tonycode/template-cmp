@@ -6,8 +6,8 @@ gradle = "9.5.1" # https://gradle.org/releases/
 
 ## --- Multiplatform ---
 kotlin = "2.3.21" # https://github.com/JetBrains/kotlin
-composeMultiplatform = "1.10.3" # https://github.com/JetBrains/compose-multiplatform
-material3 = "1.10.0-alpha05" # see at composeMultiplatform release-notes
+composeMultiplatform = "1.11.0" # https://github.com/JetBrains/compose-multiplatform
+material3 = "1.11.0-alpha07" # see at composeMultiplatform release-notes
 
 ## --- Android ---
 # reference on Android api levels: https://apilevels.com/

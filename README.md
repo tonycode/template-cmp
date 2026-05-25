@@ -1,7 +1,7 @@
 # template-cmp
 
 [![Kotlin](https://img.shields.io/badge/Kotlin-v2.3.21-blueviolet?logo=kotlin)](https://kotlinlang.org/)
-[![Compose Multiplatform](https://img.shields.io/badge/Compose%20Multiplatform-v1.10.3-4285F4?logo=jetpackcompose)](https://kotlinlang.org/compose-multiplatform/)
+[![Compose Multiplatform](https://img.shields.io/badge/Compose%20Multiplatform-v1.11.0-4285F4?logo=jetpackcompose)](https://kotlinlang.org/compose-multiplatform/)
 
 [![Platform](http://img.shields.io/badge/platform-Android-brightgreen.svg?logo=android&style=flat)](https://developer.android.com)
 [![API](https://img.shields.io/badge/API-23%2B-blue.svg?style=flat)](https://apilevels.com)
@@ -30,7 +30,7 @@ Minimal template for **Multiplatform App** that:
 
 - Gradle 9.5.1
 - Kotlin 2.3.21
-- ComposeMultiplatform 1.10.3
+- ComposeMultiplatform 1.11.0
 - Material3
 - AGP 9.2.1
 
