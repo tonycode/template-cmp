@@ -2,7 +2,7 @@
 
 [versions]
 
-gradle = "9.4.1" # https://gradle.org/releases/
+gradle = "9.5.1" # https://gradle.org/releases/
 
 ## --- Multiplatform ---
 kotlin = "2.3.21" # https://github.com/JetBrains/kotlin
@@ -15,7 +15,7 @@ android-compileSdk = "36"
 android-minSdk = "23" # 23 is min for "org.jetbrains.compose.material3:material3"
 android-targetSdk = "36"
 buildTools = "36.1.0"
-agp = "9.2.0" # https://developer.android.com/studio/releases/gradle-plugin
+agp = "9.2.1" # https://developer.android.com/studio/releases/gradle-plugin
 java = "17"
 
 androidx-activity = "1.13.0" # https://developer.android.com/jetpack/androidx/releases/activity

@@ -37,9 +37,9 @@ dependencyResolutionManagement {
     }
 }
 
-// https://docs.gradle.org/9.4.1/userguide/declaring_dependencies_basics.html#sec:type-safe-project-accessors
+// https://docs.gradle.org/9.5.1/userguide/declaring_dependencies_basics.html#sec:type-safe-project-accessors
 enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
-// https://docs.gradle.org/9.4.1/userguide/configuration_cache_enabling.html#config_cache:stable
+// https://docs.gradle.org/9.5.1/userguide/configuration_cache_enabling.html#config_cache:stable
 enableFeaturePreview("STABLE_CONFIGURATION_CACHE")
 
 include(":app:androidApp")
